@@ -1,24 +1,3 @@
-// page loader function
-window.addEventListener('load', () => {
-    const loader = document.getElementById('pageLoader');
-
-    if(!loader) return;
-
-    const hasVisited = sessionStorage.getItem('hasVisited');
-    if(!hasVisited){
-        sessionStorage.setItem('hasVisited', 'true');
-
-        setTimeout(() => {
-            loader.style.opacity = '0';
-            setTimeout(() => loader.style.display = 'none', 600);
-        }, 2000);
-    } else{
-        loader.style.display = 'none';
-    }
-});
-
-
-
 // page transition function
 document.addEventListener('DOMContentLoaded', () => {
     const transition = document.getElementById('pageTransition');
@@ -518,4 +497,5 @@ document.getElementById("subscribeForm").addEventListener("submit", function(eve
         alert("⚠️ Network error, please try again later.");
     });
 });
+
 
