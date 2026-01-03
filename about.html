@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/svg+xml">
+    <title>About Us - ATLAS - Transport and Logistics</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="about.css">
+    <!-- AOS LINK -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" /> 
+    <script src="https://kit.fontawesome.com/b55bbba4f4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="pageTransition"></div>
+
+    <div class="firstModal">
+        <div class="firtstModalCon">
+            <button class="closeModal">&times;</button>
+    
+            <h3><i class="fa-solid fa-check"></i></h3>
+            <p>Thanks for Subscribing!</p>
+        </div>
+    </div>
+
+
+
+    <div class="InfoCon">
+        <div class="infos container">
+            <div class="head-info">
+                <div class="info">
+                    <i class="fa-solid fa-envelope"></i><span>atlas@gmail.com</span>
+                </div>
+                <div class="info">
+                    <i class="fa-solid fa-location-dot"></i><span>350 Main Street, 3rd Floor. Port-Harcourt</span>
+                </div>
+                <div class="info">
+                    <i class="fa-solid fa-phone"></i><span>+234 908 558 8783</span>
+                </div>
+            </div>
+            <div class="social-icons">
+                <div>
+                    <a href="https://wa.link/nloqjg" target="_blank" class="contact__social-link">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <header class="header">
+        <nav class="navBar container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Atlas-logo">
+            </div>
+            <ul class="navLinks"> 
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="search-call-to-action">
+                <div id="accountBtn" class="account-btn">
+                    <i class="fa-solid fa-user" id="defaultUserIcon"></i>
+                    <img id="userAvatar" hidden>
+                </div>
+                <div id="accountPopUp" class="account-popup" hidden>
+                    <div id="googleSignIn"></div>
+                    <div id="userInfo" hidden>
+                        <p id="userName"></p>
+                        <button id="logoutBtn">Log Out</button>
+                    </div>
+                </div>
+                <div id="hamburgerBtn" class="hamburger-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="nav-cta">
+                    <a href="contact.html">
+                        Book Consult <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div id="menuOverlay"></div>
+
+    <aside id="mobileMenu">
+        <div class="mobile-menu-header">
+            <img src="images/logo.png" alt="Atlas-logo">
+            <button id="closeMenu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </aside>
+
+    <section class="about-hero-section container">
+        <div class="about-hero-imgCon">
+            <div class="about-hero-overlay"></div>
+            <div class="about-hero-img">
+                <img src="images/about-hero-img.jpg" alt="cargo-plane">
+            </div>
+        </div>
+        <div class="about-hero-content">
+            <h1 data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">About Us</h1>
+            <p class="breadCrumb" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="400">
+                <a href="index.html">ATLAS</a><span> ›</span> ABOUT US
+            </p>
+        </div>
+    </section>
+
+    <section class="who-we-are-section">
+        <div class="container">
+            <div class="who-we-are-imgCon" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">
+                <img src="images/worker4.jpg" alt="workers" class="workerImage">
+                <img src="images/cargoShip.jpg2.jpg" alt="cargo-ship" class="image">
+                <div class="yearStat">
+                    <div class="counter-box" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100">
+                        <span class="counter-number" data-target="21">0</span>
+                        <span class="sign">+</span>
+                    </div>
+                    <p class="year" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">Years of experience</p>
+                </div>
+            </div>
+            <div class="who-we-are-content">
+                <p class="subtitle" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">WHO WE ARE</p>
+                <h2 data-aos="fade-down" data-aos-duration="1400" data-aos-delay="200">Reducing costs and increasing efficiency</h2>
+                <p class="who-we-are-description" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400">
+                    We optimize transportation routes, streamline warehousing operations, and utilize real-time tracking to minimize delays and reduce unnecessary expenses. Our integrated logistics solutions are designed to help businesses operate more efficiently while maintaining high levels of reliability, transparency, and control.
+                </p>
+                <div class="iconContainer">
+                    <div data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">
+                        <i class="fa-solid fa-truck-fast"></i><span>Packaging and crating</span>
+                    </div>
+                    <div data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100">
+                        <i class="fa-solid fa-award"></i><span>Certified & Awards winner</span>
+                    </div>
+                </div>
+                <p class="checked" style="margin-top: 40px;" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">
+                    <i class="fa-solid fa-check"></i> <span style="color: rgb(0, 17, 46);">Two decades of experience delivering trusted logistics solutions.</span>
+                </p>
+                <p class="checked" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="400">
+                    <i class="fa-solid fa-check"></i> <span style="color: rgb(0, 17, 46);">End-to-end execution with proactive planning and innovation.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="logo-marquee-section-services">
+        <div class="marquee-container">
+            <div class="marquee-track">
+                <div class="logo-group-service">
+                    <p>
+                        Warehousing <i class="fa-solid fa-arrow-right"></i>
+                    </p>
+                    <p>
+                        Rail Freight <i class="fa-solid fa-arrow-right"></i>
+                    </p>
+                    <p>
+                        Best Service <i class="fa-solid fa-arrow-right"></i>
+                    </p>
+                    <p>
+                        Land Express <i class="fa-solid fa-arrow-right"></i>
+                    </p>
+                    <p>
+                        Air Freight <i class="fa-solid fa-arrow-right"></i>
+                    </p>
+                </div>
+                <div class="logo-group-service">
+                    <p>
+                        Warehousing <i class="fa-solid fa-arrow-right"></i>
+                    </p>
+                    <p>
+                        Rail Freight <i class="fa-solid fa-arrow-right"></i>
+                    </p>
+                    <p>
+                        Best Service <i class="fa-solid fa-arrow-right"></i>
+                    </p>
+                    <p>
+                        Land Express <i class="fa-solid fa-arrow-right"></i>
+                    </p>
+                    <p>
+                        Air Freight <i class="fa-solid fa-arrow-right"></i>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="how-it-works-section">
+        <div class="container">
+            <div class="how-it-works-header">
+                <p class="subtitle" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">How it works</p>
+                <h2 data-aos="fade-down" data-aos-duration="1400" data-aos-delay="400">Logistics Solutions to Help Businesses</h2>
+            </div>
+            <div class="processCardCon" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                <div class="process-card active">
+                    <div class="expanded">
+                        <div class="image">
+                            <img src="images/cargo-goods.jpg" alt="cargo">
+                        </div>
+                        <div class="content">
+                            <h3>Receive Packages</h3>
+                            <p>
+                                We carefully receive and verify all incoming packages to ensure accuracy and safety from the very first point of contact.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="collapsed">
+                        <span>Receive packages</span>
+                    </div>
+                </div>
+                <div class="process-card">
+                    <div class="expanded">
+                        <div class="image">
+                            <img src="images/blog-01.jpg" alt="worker">
+                        </div>
+                        <div class="content">
+                            <h3>Deliver packages</h3>
+                            <p>
+                                Our delivery process is designed to be fast, reliable, and transparent.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="collapsed">
+                        <span>Deliver packages</span>
+                    </div>
+                </div>
+                <div class="process-card">
+                    <div class="expanded">
+                        <div class="image">
+                            <img src="images/portfolio-05.jpg" alt="plane">
+                        </div>
+                        <div class="content">
+                            <h3>Transport packages</h3>
+                            <p>
+                                We provide efficient transportation solutions across air, sea, and land to move goods safely and cost-effectively.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="collapsed">
+                        <span>Transport packages</span>
+                    </div>
+                </div>
+                <div class="process-card">
+                    <div class="expanded">
+                        <div class="image">
+                            <img src="images/portfolio-03 (1).jpg" alt="worker">
+                        </div>
+                        <div class="content">
+                            <h3>Warehousing Operation</h3>
+                            <p>
+                                Our warehousing operations offer secure storage, organized inventory management.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="collapsed">
+                        <span>Warehousing Operation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="award-section">
+        <div class="container">
+            <p class="subtitle" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">Award & achievement</p>
+            <div class="awardImageCon">
+                <div data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">
+                    <img src="images/award-01.png" alt="award-01">
+                    <p>
+                        City Sustainable Transport Award (2022)
+                    </p>
+                </div>
+                <div data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                    <img src="images/award-02.png" alt="award-02">
+                    <p>
+                        Sustainable Materials Recognition – Transport Operations (2023)
+                    </p>
+                </div>
+                <div data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                    <img src="images/award-03.png" alt="award-03">
+                    <p>
+                        Top 10 Logistics Agency (2024)
+                    </p>
+                </div>
+                <div data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="800">
+                    <img src="images/award-04.png" alt="award-04">
+                    <p>
+                        Global Logistics Award – Sustainable Transport Excellence (2025)
+                    </p>
+                </div>
+                <div data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="1000">
+                    <img src="images/award-05.png" alt="award-05">
+                    <p>
+                        Women in Logistics & Transport Leadership Award (2025)
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="our-experience-section">
+        <div class="container">
+            <div class="our-experience-content">
+                <div class="first-content-container">
+                    <p class="subtitle" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">Our experience</p>
+                    <h3 data-aos="fade-right" data-aos-duration="1400" data-aos-delay="200">Leader In Supply Chain Storage & Distribution</h3>
+                    <div class="listCon">
+                        <div>
+                            <ul>
+                                <li data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100"><i class="fa-solid fa-square-check"></i>Safe Packing</li>
+                                <li data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400"><i class="fa-solid fa-square-check"></i>Ship Everywhere</li>
+                                <li data-aos="fade-up" data-aos-duration="1400" data-aos-delay="600"><i class="fa-solid fa-square-check"></i>Zero Risk</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <ul>
+                                <li data-aos="fade-up" data-aos-duration="1400" data-aos-delay="800"><i class="fa-solid fa-square-check"></i>In Time Delivery</li>
+                                <li data-aos="fade-up" data-aos-duration="1400" data-aos-delay="1000"><i class="fa-solid fa-square-check"></i>Cost Saving</li>
+                                <li data-aos="fade-up" data-aos-duration="1400" data-aos-delay="1200"><i class="fa-solid fa-square-check"></i>Fastest Shipping</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div data-aos="fade-right" data-aos-duration="1400" data-aos-delay="1000">
+                        <a href="service.html" class="our-experience-cta">
+                            More Details <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="second-content-container">
+                    <div class="statsCard counter-box">
+                        <i class="fa-solid fa-arrow-up" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100"></i>
+                        <span class="counter-number" data-target="150">0</span>
+                        <span class="sign">k</span>
+                        <p data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400">
+                            Join the company that sets the standard in logistics excellence.
+                        </p>
+                    </div>
+                    <div class="statsCard counter-box">
+                        <i class="fa-solid fa-arrow-up" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100"></i>
+                        <span class="counter-number" data-target="245">0</span>
+                        <span class="sign">k</span>
+                        <p data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400">
+                            Successful Project Completion for all transport authorized
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="members-section">
+        <div class="container">
+            <div class="member-header">
+                <p class="subtitle"data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">Our Team</p>
+            </div>
+            <div class="members">
+                <div class="members-header">
+                    <h3 data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">Meet Our Special Support Team Members!</h3>
+                </div>
+                <div class="member-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                    <img src="images/member1.jpg" alt="member">
+                    <div class="overlay">
+                        <h4>Andrea Luies</h4>
+                        <p>Delivery Manager</p>
+                        <div class="socials">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-x-twitter"></i>
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="member-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                    <img src="images/member2.jpg" alt="member">
+                    <div class="overlay">
+                        <h4>John Donald</h4>
+                        <p>Technical Lead</p>
+                        <div class="socials">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-x-twitter"></i>
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="member-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="800">
+                    <img src="images/member3.jpg" alt="member">
+                    <div class="overlay">
+                        <h4>Alex M.</h4>
+                        <p>Shipping Head</p>
+                        <div class="socials">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-x-twitter"></i>
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="member-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="1000">
+                    <img src="images/member4.jpg" alt="member">
+                    <div class="overlay">
+                        <h4>John Harris</h4>
+                        <p>Program Manager</p>
+                        <div class="socials">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-x-twitter"></i>
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="member-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="1200">
+                    <img src="images/member5.jpg" alt="member">
+                    <div class="overlay">
+                        <h4>Sarah Maddison</h4>
+                        <p>Data analyst</p>
+                        <div class="socials">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-x-twitter"></i>
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="member-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="1400">
+                    <img src="images/member6.jpg" alt="member">
+                    <div class="overlay">
+                        <h4>Micheal Grey</h4>
+                        <p>Business analyst</p>
+                        <div class="socials">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-x-twitter"></i>
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="logo-marquee-section">
+        <div class="marquee-container">
+            <div class="marquee-track">
+                <div class="logo-group">
+                    <img src="images/client-global-01.png" alt="global" class="logo">
+                    <img src="images/client-global-02.png" alt="express" class="logo">
+                    <img src="images/client-global-03.png" alt="cargo" class="logo">
+                    <img src="images/client-global-04.png" alt="expr" class="logo">
+                    <img src="images/client-global-05.png" alt="logista" class="logo">
+                    <img src="images/client-global-06.png" alt="deliv" class="logo">
+                    <img src="images/client-global-07.png" alt="fastSh" class="logo">
+                    <img src="images/client-global-08.png" alt="drone" class="logo">
+                    <img src="images/client-global-09.png" alt="fastBox" class="logo">
+                </div>
+                <div class="logo-group">
+                    <img src="images/client-global-01.png" alt="global" class="logo">
+                    <img src="images/client-global-02.png" alt="express" class="logo">
+                    <img src="images/client-global-03.png" alt="cargo" class="logo">
+                    <img src="images/client-global-04.png" alt="expr" class="logo">
+                    <img src="images/client-global-05.png" alt="logista" class="logo">
+                    <img src="images/client-global-06.png" alt="deliv" class="logo">
+                    <img src="images/client-global-07.png" alt="fastSh" class="logo">
+                    <img src="images/client-global-08.png" alt="drone" class="logo">
+                    <img src="images/client-global-09.png" alt="fastBox" class="logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="subscribe-section">
+        <div class="container">
+            <div class="subscribe-content">
+                <div class="subscribe-header">
+                    <h4 data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100">Subscribe for latest updates & insights</h4>
+                </div>
+                <form class="EmailCon" id="subscribeForm" action="https://formspree.io/f/mkonanyw" method="POST">
+                    <div class="input-wrapper">
+                        <input type="email" name="email" id="email" class="stay-updatedEmail" placeholder="Enter Your Email Address" required>
+                    </div>
+                    <button type="submit" class="submit-button" data-aos="fade-down" data-aos-duration="1400" data-aos-delay="200">
+                        Subscribe Now<i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footerContainer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo-container" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                    <div class="logoCon">
+                        <img src="images/logo-white.png" alt="logo">
+                    </div>
+                    <div class="footer-icon-container">
+                        <div>
+                            <a href="https://wa.link/nloqjg" target="_blank" class="contact__social-link">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-contact" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">
+                    <p class="footer-header">
+                        Say Hello
+                    </p>
+                    <p class="contact">
+                        +234 908 558 8783 <br> atlas@gmail.com
+                    </p>
+                </div>
+                <div class="footer-quick-link" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                    <p class="footer-header">
+                        Useful Link
+                    </p>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="service.html">Our Service</a></li>
+                        <li><a href="about.html">Company</a></li>
+                        <li><a href="#">News & Media</a></li>
+                        <li><a href="#">Team</a></li>
+                    </ul>
+                </div>
+                <div class="our-services-link" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                    <p class="footer-header">
+                        Our Services
+                    </p>
+                    <ul>
+                        <li><a href="service.html">Logistics</a></li>
+                        <li><a href="service.html">Manufacturing</a></li>
+                        <li><a href="service.html">Production</a></li>
+                        <li><a href="service.html">Transportation</a></li>
+                        <li><a href="service.html">Warehouse</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>Copyright © 2025 Atlas, All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <button id="scrollToTopBtn" title="Go to top">
+        <i class="fa-solid fa-plane"></i>
+    </button>
+
+
+
+    
+    <script src="about.js"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1400,
+        once: true,
+        easing: 'ease-in-out'
+      });
+    </script>
+</body>
+</html>

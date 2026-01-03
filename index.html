@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/svg+xml">
+    <title>ATLAS - Logistics and Transport</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <!-- AOS LINK -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" /> 
+    <script src="https://kit.fontawesome.com/b55bbba4f4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="pageTransition"></div>
+    <div id="pageLoader">
+        <img src="images/logo-white.png" alt="Loading Logo">
+    </div>
+
+    <div class="infos container">
+        <div class="head-info">
+            <div class="info">
+                <i class="fa-solid fa-envelope"></i><span>atlas@gmail.com</span>
+            </div>
+            <div class="info">
+                <i class="fa-solid fa-location-dot"></i><span>350 Main Street, 3rd Floor. Port-Harcourt</span>
+            </div>
+            <div class="info">
+                <i class="fa-solid fa-phone"></i><span>+234 908 558 8783</span>
+            </div>
+        </div>
+        <div class="social-icons">
+            <div>
+                <a href="https://wa.link/nloqjg" target="_blank" class="contact__social-link">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+            <div>
+                <a href="#">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+            </div>
+            <div>
+                <a href="#">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+            </div>
+            <div>
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="firstModal">
+        <div class="firtstModalCon">
+            <button class="closeModal">&times;</button>
+            <h3><i class="fa-solid fa-check"></i></h3>
+            <p>Thanks for Subscribing!</p>
+        </div>
+    </div>
+    
+    <header class="header">
+        <nav class="navBar container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Atlas-logo">
+            </div>
+            <ul class="navLinks"> 
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="search-call-to-action">
+                <div id="accountBtn" class="account-btn">
+                    <i class="fa-solid fa-user" id="defaultUserIcon"></i>
+                    <img id="userAvatar" hidden>
+                </div>
+                <div id="accountPopUp" class="account-popup" hidden>
+                    <div id="googleSignIn"></div>
+                    <div id="userInfo" hidden>
+                        <p id="userName"></p>
+                        <button id="logoutBtn">Log Out</button>
+                    </div>
+                </div>
+                <div id="hamburgerBtn" class="hamburger-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="nav-cta">
+                    <a href="contact.html">
+                        Book Consult <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div id="menuOverlay"></div>
+
+    <aside id="mobileMenu">
+        <div class="mobile-menu-header">
+            <img src="images/logo.png" alt="Atlas-logo">
+            <button id="closeMenu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </aside>
+
+    <section class="hero-section container">
+        <div class="hero-slideshow">
+            <div class="Overlay"></div>
+            <div class="hero-slide active">
+                <img src="images/cargo-plane.jpg" alt="cargo-plane">
+            </div>
+            <div class="hero-slide">
+                <img src="images/cargo-truck.jpg" alt="cargo-truck">
+            </div>
+            <div class="hero-slide">
+                <img src="images/cargo-ship.jpg" alt="cargo-ship">
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <span>ATLAS LOGISTICS</span>
+            <h1 class="slide-in">Committed to</h1>
+            <h1 class="slide-in">Your Logistics</h1>
+            <h1 class="slide-in">Needs.</h1>
+            <div>
+                <a href="service.html" class="slide-in">
+                    Our Services <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+        </div>
+    </section>
+
+    <section class="card-section container">
+        <div class="service-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+            <a href="service.html">
+                <img src="images/cargoTruck.jpg" alt="cargoTruck" loading="lazy">
+                <div class="tag">Road Freight</div>
+            </a>
+        </div>
+        <div class="service-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="500">
+            <a href="service.html">
+                <img src="images/cargoPlane.jpg" alt="cargoTruck" loading="lazy">
+                <div class="tag">Air Freight</div>
+            </a>
+        </div>
+        <div class="service-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="1000">
+            <a href="service.html">
+                <img src="images/cargoShip.jpg" alt="cargoTruck" loading="lazy">
+                <div class="tag">Ship Freight</div>
+            </a>
+        </div>
+        <div class="certificate-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="1000">
+            <div>
+                <img src="images/1st-award-certificate.png" alt="certificate-award">
+                <h4>#1 & Certified Award Logistics Services</h4>
+            </div>
+            <p>
+                We have got awards thanks to our amazing clients.
+            </p>
+        </div>
+    </section>
+
+    <section class="experience-section">
+        <div class="header-and-indicators">
+            <div class="header-content">
+                <p class="subtitle" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">OUR SOLUTIONS</p>
+                <h2 class="title" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="500">Logistics Solutions <br> to Help Business</h2>
+            </div>
+            <div class="carousel-indicators" id="carouselIndicators">
+                <span class="Indicator active" data-index="0"></span>
+                <span class="Indicator" data-index="1"></span>
+            </div>
+        </div>
+        <div class="cards-wrapper">
+            <div class="cards-track" id="cardsTrack">
+                <div class="card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                    <h3>Warehouse Storage</h3>
+                    <p>
+                        Secure and flexible storage solutions designed to optimize your supply chain. We offer ambient, climate-controlled, and bonded options.
+                    </p>
+                    <div class="icon">
+                        <i class="fa-solid fa-boxes-packing"></i>
+                    </div>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">
+                    <h3>Real Time Tracking</h3>
+                    <p>
+                        Gain immediate visibility into your shipments with 24/7 real-time tracking. Monitor location, status, and estimated delivery times.
+                    </p>
+                    <div class="icon">
+                        <i class="fa-solid fa-map-location"></i>
+                    </div>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                    <h3>Distribution Centers</h3>
+                    <p>
+                        Leverage our strategically located distribution centers to efficiently break down and ship your goods and streamline fulfillment.
+                    </p>
+                    <div class="icon">
+                        <i class="fa-solid fa-warehouse"></i>
+                    </div>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                    <h3>Bonded Warehousing</h3>
+                    <p>
+                        Benefit from specialized storage for imported goods before duties are paid. Our customs-bonded facilities offer flexibility compliance.
+                    </p>
+                    <div class="icon">
+                        <i class="fa-solid fa-key"></i>
+                    </div>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="800">
+                    <h3>Last Mile Delivery</h3>
+                    <p>
+                        Ensure the final journey is the fastest. Our specialized last mile service guarantees swift, accurate, and professional delivery.
+                    </p>
+                    <div class="icon">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="1000">
+                    <h3>Customs Brokerage</h3>
+                    <p>
+                        Simplify international shipping complexities. Our expert customs brokers handle all documentation, tariffs, and regulatory requirements.
+                    </p>
+                    <div class="icon">
+                        <i class="fa-solid fa-passport"></i>
+                    </div>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="1200">
+                    <h3>Freight Forwarding</h3>
+                    <p>
+                        Manage diverse shipping needs effortlessly. We coordinate complex multi-modal transport (air, sea, road) globally, providing efficient routing.
+                    </p>
+                    <div class="icon">
+                        <i class="fa-solid fa-ship"></i>
+                    </div>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="1400">
+                    <h3>Supply Chain Consulting</h3>
+                    <p>
+                        Optimize your entire operation from end-to-end. Our consultants analyze your current logistics flow to identify inefficiencies and build resilient.
+                    </p>
+                    <div class="icon">
+                        <i class="fa-solid fa-chart-simple"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="experience-section2">
+        <div class="imgCon">
+            <img src="images/cargo-goods.jpg" alt="worker" loading="lazy" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+        </div>
+        <div class="experience-content">
+            <p class="subtitle" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="200">OUR EXPERIENCE</p>
+            <h2 data-aos="fade-down" data-aos-duration="1400" data-aos-delay="400">Maximizing efficiency in delivery services</h2>
+            <p class="experience-content-description" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                Atlas logistics company specializes in managing the transportation, storage, and distribution of goods. It offers services such as freight forwarding, warehousing, inventory management,
+                and end-to-end supply chain logistics solutions tailored to business needs.
+            </p>
+            <div class="statCon">
+                <div class="counter-item" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                    <div class="counter-box">
+                        <div class="counter-content">
+                            <span class="counter-number" data-target="85">0</span>
+                            <span class="percentage-sign">%</span>
+                        </div>
+                        <img src="images/loader1.png" alt="Progress Circle" class="progress-bg">
+                    </div>
+                    <p class="counter-label">Quality <br> Control <br> System</p>
+                </div>
+                <div class="counter-item" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                    <div class="counter-box">
+                        <div class="counter-content">
+                            <span class="counter-number" data-target="93">0</span>
+                            <span class="percentage-sign">%</span>
+                        </div>
+                        <img src="images/loader1.png" alt="Progress Circle" class="progress-bg">
+                    </div>
+                    <p class="counter-label">Highly <br> Professional <br>Staff</p>
+                </div>
+            </div>
+            <p class="checked" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="1000">
+                <i class="fa-solid fa-check"></i> With over two decades of experience providing solutions
+            </p>
+            <p class="checked" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="1200">
+                <i class="fa-solid fa-check"></i> See projects through and proactively develop solutions
+            </p>
+            <div class="experience-cta2" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="1400">
+                <a href="contact.html" class="experience-cta">
+                    Get Started <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="logo-marquee-section">
+        <div class="marquee-container">
+            <div class="marquee-track">
+                <div class="logo-group">
+                    <img src="images/client-global-01.png" alt="global" class="logo">
+                    <img src="images/client-global-02.png" alt="express" class="logo">
+                    <img src="images/client-global-03.png" alt="cargo" class="logo">
+                    <img src="images/client-global-04.png" alt="expr" class="logo">
+                    <img src="images/client-global-05.png" alt="logista" class="logo">
+                    <img src="images/client-global-06.png" alt="deliv" class="logo">
+                    <img src="images/client-global-07.png" alt="fastSh" class="logo">
+                    <img src="images/client-global-08.png" alt="drone" class="logo">
+                    <img src="images/client-global-09.png" alt="fastBox" class="logo">
+                </div>
+                <div class="logo-group">
+                    <img src="images/client-global-01.png" alt="global" class="logo">
+                    <img src="images/client-global-02.png" alt="express" class="logo">
+                    <img src="images/client-global-03.png" alt="cargo" class="logo">
+                    <img src="images/client-global-04.png" alt="expr" class="logo">
+                    <img src="images/client-global-05.png" alt="logista" class="logo">
+                    <img src="images/client-global-06.png" alt="deliv" class="logo">
+                    <img src="images/client-global-07.png" alt="fastSh" class="logo">
+                    <img src="images/client-global-08.png" alt="drone" class="logo">
+                    <img src="images/client-global-09.png" alt="fastBox" class="logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="our-history">
+        <div class="history-header">
+            <div>
+                <p class="subtitle" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">OUR HISTORY</p>
+                <h2 data-aos="fade-right" data-aos-duration="1400" data-aos-delay="200">Let's Join in logistical <br> challenges Covered</h2>
+            </div>
+            <div data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400">
+                <a href="about.html" class="history-cta">
+                    Read More <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        <div class="history-content">
+            <div class="history-nav">
+                <div class="history-item active-nav" data-year="2005" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="600">
+                    <div class="history-date">2005</div>
+                    <div class="history-details">
+                        <h3>We started Atlas Logistics</h3>
+                        <p>
+                            Founded by Daniel Edegbe our initial goal was simple: to establish a foundation of trust and precision in every shipment.
+                        </p>
+                    </div>
+                </div>
+                <div class="history-item" data-year="2012" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="800">
+                    <div class="history-date">2012</div>
+                    <div class="history-details">
+                        <h3>Market Leadership</h3>
+                        <p>
+                            By 2012, strategic expansion into international freight and the adoption of cutting-edge real-time tracking technology allowed us to offer unparalleled service reliability.
+                        </p>
+                    </div>
+                </div>
+                <div class="history-item" data-year="2023" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="1000">
+                    <div class="history-date">2023</div>
+                    <div class="history-details">
+                        <h3>Global Brand</h3>
+                        <p>
+                            By expanding our services to four continents and securing ISO certifications, we are now recognized worldwide for delivering end-to-end supply chain.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="history-display-container" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="1600">
+                <div class="history-image active" data-year="2005">
+                    <img src="images/workers.jpg" alt="workers" loading="lazy">
+                </div>
+                <div class="history-image" data-year="2012">
+                    <img src="images/worker2.jpg" alt="workers" loading="lazy">
+                </div>
+                <div class="history-image" data-year="2023">
+                    <img src="images/worker3.jpg" alt="workers" loading="lazy">
+                </div>
+            </div>
+        </div>
+
+        <div class="logo-marquee-section-services">
+            <div class="marquee-container">
+                <div class="marquee-track">
+                    <div class="logo-group-service">
+                        <p>
+                            Warehousing <i class="fa-solid fa-arrow-right"></i>
+                        </p>
+                        <p>
+                            Rail Freight <i class="fa-solid fa-arrow-right"></i>
+                        </p>
+                        <p>
+                            Best Service <i class="fa-solid fa-arrow-right"></i>
+                        </p>
+                        <p>
+                            Land Express <i class="fa-solid fa-arrow-right"></i>
+                        </p>
+                        <p>
+                            Air Freight <i class="fa-solid fa-arrow-right"></i>
+                        </p>
+                    </div>
+                    <div class="logo-group-service">
+                        <p>
+                            Warehousing <i class="fa-solid fa-arrow-right"></i>
+                        </p>
+                        <p>
+                            Rail Freight <i class="fa-solid fa-arrow-right"></i>
+                        </p>
+                        <p>
+                            Best Service <i class="fa-solid fa-arrow-right"></i>
+                        </p>
+                        <p>
+                            Land Express <i class="fa-solid fa-arrow-right"></i>
+                        </p>
+                        <p>
+                            Air Freight <i class="fa-solid fa-arrow-right"></i>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio-section">
+        <div class="container">
+            <div class="portfolio-imgContainer">
+                <div class="pImgCon" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100">
+                    <img src="images/portfolio-03 (1).jpg" alt="portfolio-03">
+                    <div class="description">
+                        <h4>FAST DELIVERY</h4>
+                        <p>
+                            Warehouse <br> Inventory
+                        </p>
+                    </div>
+                </div>
+                <div class="pImgCon" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="200">
+                    <img src="images/portfolio-05.jpg" alt="portfolio-05">
+                    <div class="description">
+                        <h4>Fast Delivery</h4>
+                        <p>
+                            Indian Logistic <br> Hub
+                        </p>
+                    </div>
+                </div>
+                <div class="pImgCon" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400">
+                    <img src="images/portfolio-06.jpg" alt="portfolio-06">
+                    <div class="description">
+                        <h4>STANDARD DELIVERY</h4>
+                        <p>
+                            Tribal <br> Information
+                        </p>
+                    </div>
+                </div>
+                <div class="pImgCon" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="600">
+                    <img src="images/portfolio-01.jpg" alt="portfolio-01">
+                    <div class="description">
+                        <h4>ANALYSTICS</h4>
+                        <p>
+                            Consulting <br> Storage
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-section">
+        <div class="container">
+            <div class="pricing-container">
+                <div class="pricing-header">
+                    <p class="subtitle" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">PRICING TABLE</p>
+                    <h2 data-aos="fade-right" data-aos-duration="1400" data-aos-delay="400">The Right Price. <br> The Right Solution. <br> Scalable to your Needs.</h2>
+                </div>
+                <div class="pricing-content">
+                    <div class="basic-pricing" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="600">
+                        <div>
+                            <h3>Basic</h3>
+                            <p>
+                                For normaly check up plan
+                            </p>
+                        </div>
+                        <div>
+                            <ul>
+                                <li><i class="fa-solid fa-circle"></i>  Customs brokerage</li>
+                                <li><i class="fa-solid fa-circle"></i>  Quick Pickup & delivery</li>
+                                <li><i class="fa-solid fa-circle"></i>  Delivery in Working Days</li>
+                                <li><i class="fa-solid fa-circle"></i>  Insurance support</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="price">₦71,000<span>/mo</span></p>
+                            <a href="contact.html" class="price-cta">
+                                Get Started <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="premium-pricing" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="800">
+                        <div>
+                            <h3>Premium</h3>
+                            <p>
+                                Great for private individuals
+                            </p>
+                        </div>
+                        <div>
+                            <ul>
+                                <li><i class="fa-solid fa-circle"></i>  Express Customs Clearance</li>
+                                <li><i class="fa-solid fa-circle"></i>  Advanced Real-Time Tracking</li>
+                                <li><i class="fa-solid fa-circle"></i>  Dedicated Control Tower Access</li>
+                                <li><i class="fa-solid fa-circle"></i>  High-Value Cargo Insurance</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="price">₦143,000<span>/mo</span></p>
+                            <a href="contact.html" class="Price-cta">
+                                Get Started <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial-section">
+        <div class="testimonial-container">
+            <div class="quote-icon-wrapper">
+                <i class="fa fa-quote-right large-quote-icon"></i>             
+                <svg class="rotating-text-svg" viewBox="0 0 100 100">
+                    <path id="circlePath" 
+                          fill="none" 
+                          stroke="none" 
+                          d="M 50, 50 m -40, 0 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0" 
+                    />
+                    <text class="circular-text" dy="3">
+                        <textPath href="#circlePath">
+                            TESTIMONIALS &bull; REVIEWED BY CLIENTS &bull; 
+                        </textPath>
+                    </text>
+                </svg>
+            </div>
+            
+            <div class="carousel-indicator" id="carouselIndicator">
+                <span class="Indicator active" data-index="0"></span>
+                <span class="Indicator" data-index="1"></span>
+            </div>
+            <div class="card-wrapper">
+                <div class="card-track" id="cardTrack">
+                    <div class="cards" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                        <div class="stars">★★★★☆</div>
+                        <p>
+                            "The real-time tracking feature is a game-changer for our e-commerce flow. It allows us to give our customers highly accurate delivery windows."
+                        </p>
+                        <div class="author-detail">
+                            <div class="img">
+                                <img src="images/reviewer-01.jpg" alt="reviewer" loading="lazy">
+                            </div>
+                            <div>
+                                <p class="name">
+                                    Mike Davis <br> <span>Operations Manager</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cards" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "Our trust in this company is built on their consistency and meticulous approach. They manage our most fragile and time-sensitive cargo with extreme care"
+                        </p>
+                        <div class="author-detail">
+                            <div class="img">
+                                <img src="images/reviewer-02.jpg" alt="reviewer" loading="lazy">
+                            </div>
+                            <p class="name">
+                                Sarah Jenkins <br> <span>Global Sourcing Director</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="cards" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                        <div class="stars">★★★★☆</div>
+                        <p>
+                            "The difference is in their transparency. The advanced tracking isn't just a dot on a map; it's a reliable projection that allows us to manage customer expectations perfectly."
+                        </p>
+                        <div class="author-detail">
+                            <div class="img">
+                                <img src="images/reviewer-03.jpg" alt="reviewer" loading="lazy">
+                            </div>
+                            <p class="name">
+                                Eliabeth <br> <span>Retail Logistics Coordinator</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="cards" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "We trust them implicitly with our international compliance. Their expertise in complex customs regulations has prevented costly border delays and fines, which is invaluable for global trade."
+                        </p>
+                        <div class="author-detail">
+                            <div class="img">
+                                <img src="images/reviewer-04.jpg" alt="reviewer" loading="lazy">
+                            </div>
+                            <p class="name">
+                                John M. <br> <span>Supply Chain Analyst</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location-section">
+        <div class="container">
+            <div class="location container">
+                <div class="location-display-box">
+                    <div class="location-imgCon">
+                        <img src="images/map-img.png" alt="map" loading="lazy">
+                    </div>        
+                    <div class="map-content-container">
+                        <div>
+                            <p class="map-subtitle" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100">
+                                Global presence
+                            </p>
+                            <h3 data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400">List of nations we <br> work with worldwide</h3>
+                        </div>
+                        <div class="location-content-overlay">
+                            <div class="location-info active">
+                                <h4 class="location-country">United States</h4>
+                                <p class="location-address">123 Logistics Way, Suite 400, New York, NY 10001</p>
+                            </div>
+                            <div class="location-info">
+                                <h4 class="location-country">Nigeria</h4>
+                                <p class="location-address">55 Marina Road, Apapa Wharf, Lagos, Nigeria</p>
+                            </div>
+                            <div class="location-info">
+                                <h4 class="location-country">Canada</h4>
+                                <p class="location-address">100 Maple Drive, Unit B, Toronto, ON M1B 5W7</p>
+                            </div>
+                            <div class="location-info" data-location="GERMANY">
+                                <h4 class="location-country">Germany</h4>
+                                <p class="location-address">40 Hafenallee, 20457 Hamburg, Germany</p>
+                            </div>
+                            <div class="location-nav-arrows" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100">
+                                <div>
+                                    <button class="nav-arrow prev-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+                                </div>
+                                <div>
+                                    <button class="nav-arrow next-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>    
+    
+                    <div class="statsCon">
+                        <div class="statsCard counter-box">
+                            <i class="fa-solid fa-arrow-up" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100"></i>
+                            <span class="counter-number" data-target="245">0</span>
+                            <span class="sign">k</span>
+                            <p data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400">
+                                Over 245,000 transport projects successfully completed for authorized clients nationwide.
+                            </p>
+                        </div>
+                        <div class="statsCard counter-box">
+                            <i class="fa-solid fa-arrow-up" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="200"></i>
+                            <span class="counter-number" data-target="30">0</span>
+                            <span class="sign">k</span>
+                            <p data-aos="fade-up" data-aos-duration="1400" data-aos-delay="600">
+                                More than 30,000 logistics operations driven by proactive communication and precise coordination.
+                            </p>
+                        </div>
+                        <div class="statsCard counter-box">
+                            <i class="fa-solid fa-arrow-up" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400"></i>
+                            <span class="counter-number" data-target="89">0</span>
+                            <span class="sign">m</span>
+                            <p data-aos="fade-up" data-aos-duration="1400" data-aos-delay="800">
+                                Over 89 million units handled through careful planning, effective resource management, and end-to-end operational control.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-header">
+                <p class="subtitle" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">OUR BLOG</p>
+                <h3 data-aos="fade-up" data-aos-duration="1400" data-aos-delay="200">Updated Blogs & News</h3>
+            </div>
+            <div class="blog-content">
+                <div class="blog-imgCon" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                    <img src="images/blog-01.jpg" alt="blog-image" loading="lazy">
+                    <span>LOGISTICS</span>
+                </div>
+                <div class="blog-cards">
+                    <div class="blog-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">
+                        <h4>The Shift to Green Logistics</h4>
+                        <p>
+                            Sustainability is no longer a luxury—it's essential. Discover pract...
+                        </p>
+                        <span>AtlasPBM - 26 DEC, 2024</span>
+                        <a href="about.html" class="blog-cta">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="blog-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                        <h4>Remote Asset Monitoring and Contr...</h4>
+                        <p>
+                            Gain 24/7 visibility into your high-value assets. Our IoT-enabled...
+                        </p>
+                        <span>AtlasPBM - 01 JAN, 2025</span>
+                        <a href="about.html" class="blog-cta">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="blog-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                        <h4>Your Guide To Picking The Right Shipping...</h4>
+                        <p>
+                            Choosing between LCL, FCL, and air freight can be complex. This guide simplifies the process, helping you...
+                        </p>
+                        <span>AtlasPBM - 26 JAN, 2024</span>
+                        <a href="about.html" class="blog-cta">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="blog-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="800">
+                        <h4>Delivering the Best Global Logistics Services</h4>
+                        <p>
+                            Achieving true global reach requires expertise in compliance and complex customs. Discover the...
+                        </p>
+                        <span>AtlasPBM - 05 FEB, 2024</span>
+                        <a href="about.html" class="blog-cta">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="subscribe-section">
+        <div class="container">
+            <div class="subscribe-content">
+                <div class="subscribe-header">
+                    <h4 data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100">Subscribe for latest updates & insights</h4>
+                </div>
+                <form class="EmailCon" id="subscribeForm" action="https://formspree.io/f/mkonanyw" method="POST">
+                    <div class="input-wrapper">
+                        <input type="email" name="email" id="email" class="stay-updatedEmail" placeholder="Enter Your Email Address" required>
+                    </div>
+                    <button type="submit" class="submit-button" data-aos="fade-down" data-aos-duration="1400" data-aos-delay="200">
+                        Subscribe Now<i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footerContainer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo-container" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                    <div class="logoCon">
+                        <img src="images/logo-white.png" alt="logo">
+                    </div>
+                    <div class="footer-icon-container">
+                        <div>
+                            <a href="https://wa.link/nloqjg" target="_blank" class="contact__social-link">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-contact" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">
+                    <p class="footer-header">
+                        Say Hello
+                    </p>
+                    <p class="contact">
+                        +234 908 558 8783 <br> atlas@gmail.com
+                    </p>
+                </div>
+                <div class="footer-quick-link" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                    <p class="footer-header">
+                        Useful Link
+                    </p>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="service.html">Our Service</a></li>
+                        <li><a href="about.html">Company</a></li>
+                        <li><a href="about.html">News & Media</a></li>
+                        <li><a href="about.html">Team</a></li>
+                    </ul>
+                </div>
+                <div class="our-services-link" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                    <p class="footer-header">
+                        Our Services
+                    </p>
+                    <ul>
+                        <li><a href="service.html">Logistics</a></li>
+                        <li><a href="service.html">Manufacturing</a></li>
+                        <li><a href="service.html">Production</a></li>
+                        <li><a href="service.html">Transportation</a></li>
+                        <li><a href="service.html">Warehouse</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>Copyright © 2026 Atlas, All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <button id="scrollToTopBtn" title="Go to top">
+        <i class="fa-solid fa-plane"></i>
+    </button>
+    <script src="script.js"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1400,
+        once: true,
+        easing: 'ease-in-out'
+      });
+    </script>
+</body>
+</html>

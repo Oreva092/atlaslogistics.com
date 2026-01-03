@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/svg+xml">
+    <title>Contact Page - ATLAS - Logistics and Transport</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="contact.css">
+    <!-- AOS LINK -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" /> 
+    <script src="https://kit.fontawesome.com/b55bbba4f4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="pageTransition"></div>
+
+    <div class="firstModal">
+        <div class="firtstModalCon">
+            <button class="closeModal">&times;</button>
+            <h3><i class="fa-solid fa-check"></i></h3>
+            <p>Thanks for Subscribing!</p>
+        </div>
+    </div>
+
+    <div class="messageModal">
+        <div class="messageModalCon">
+            <button class="closeMessageModal">&times;</button>
+            <h3><i class="fa-solid fa-paper-plane"></i></h3>
+            <p>Your message has been sent successfully!</p>
+        </div>
+    </div>
+    
+
+
+    <div class="InfoCon">
+        <div class="infos container">
+            <div class="head-info">
+                <div class="info">
+                    <i class="fa-solid fa-envelope"></i><span>atlas@gmail.com</span>
+                </div>
+                <div class="info">
+                    <i class="fa-solid fa-location-dot"></i><span>350 Main Street, 3rd Floor. Port-Harcourt</span>
+                </div>
+                <div class="info">
+                    <i class="fa-solid fa-phone"></i><span>+234 908 558 8783</span>
+                </div>
+            </div>
+            <div class="social-icons">
+                <div>
+                    <a href="https://wa.link/nloqjg" target="_blank" class="contact__social-link">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <header class="header">
+        <nav class="navBar container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Atlas-logo">
+            </div>
+            <ul class="navLinks"> 
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="search-call-to-action">
+                <div id="accountBtn" class="account-btn">
+                    <i class="fa-solid fa-user" id="defaultUserIcon"></i>
+                    <img id="userAvatar" hidden>
+                </div>
+                <div id="accountPopUp" class="account-popup" hidden>
+                    <div id="googleSignIn"></div>
+                    <div id="userInfo" hidden>
+                        <p id="userName"></p>
+                        <button id="logoutBtn">Log Out</button>
+                    </div>
+                </div>
+                <div id="hamburgerBtn" class="hamburger-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="nav-cta">
+                    <a href="contact.html">
+                        Book Consult <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div id="menuOverlay"></div>
+
+    <aside id="mobileMenu">
+        <div class="mobile-menu-header">
+            <img src="images/logo.png" alt="Atlas-logo">
+            <button id="closeMenu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </aside>
+
+
+    <section class="contact-hero-section container">
+        <div class="contact-hero-imgCon">
+            <div class="contact-hero-overlay"></div>
+            <div class="contact-hero-img">
+                <img src="images/cargo-ship.jpg" alt="cargo-ship">
+            </div>
+        </div>
+        <div class="contact-hero-content">
+            <h1 data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">Contact Us</h1>
+            <p class="breadCrumb" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="400">
+                <a href="index.html">ATLAS</a><span> ›</span> CONTACT US
+            </p>
+        </div>
+    </section>
+
+    <section class="contact-card-section">
+        <div class="container">
+            <div class="contact-cardCon">
+                <div class="contact-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                    <h3>Mail Us 24/7</h3>
+                    <p>
+                        atlas@gmail.com
+                    </p>
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">
+                    <h3>Our Location</h3>
+                    <p>
+                        350 Main Street, 3rd Floor. <br> Port-Harcourt
+                    </p>
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                    <h3>Call Us 24/7</h3>
+                    <p>
+                        +234 908 558 8783 <br> +234 812 668 0282
+                    </p>
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-card" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                    <h3>Working Days</h3>
+                    <p>
+                        Mon to Fri - 09:00 - 06:00pm <br> Saturday to Sunday - Closed
+                    </p>
+                    <i class="fa-solid fa-calendar"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-content-section">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-header">
+                    <p class="subtitle" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">Contact us</p>
+                    <h1 data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">Write us what you want to know</h1>
+                    <p data-aos="fade-down" data-aos-duration="1400" data-aos-delay="400">
+                        We’re here to help. Whether you have questions about our services, need more information, or want to make an inquiry, feel free to send us a message and our team will get back to you as soon as possible.
+                    </p>
+                    <img src="images/contact-img.png" alt="contact-img">
+                </div>
+                <div class="container-form">
+                    <form class="formContainer" action="https://formspree.io/f/mkonanyw" method="POST" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                        <h3 class="title">Send a message to our staff</h3>
+                        <p>Your email address will not be published. Required fields are marked *</p>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="full-name" class="form-label">Full Name <span>*</span></label>
+                                <input type="text" id="full-name" name="full-name" placeholder="Your Name" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address <span>*</span></label>
+                                <input type="email" id="email" name="email" placeholder="Your Email" class="form-input email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number <span>*</span></label>
+                                <input type="number" id="phone-number" name="phone-number" placeholder="Your Phone No." class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject <span>*</span></label>
+                                <input type="text" id="subject" name="subject" placeholder="Subject" class="form-input" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="message" class="form-label">Message <span class="msg-span">*</span></label>
+                            <textarea id="message" name="message" rows="4" placeholder="Message" class="form-textarea"></textarea>
+                        </div>
+                        <p class="save-login">
+                            <input type="checkbox"><span> Save my name, email, and website in this browser for the next time I comment.</span>
+                        </p>
+                        <div>
+                            <button type="submit" class="submit-button">Send Message <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="logo-marquee-section">
+        <div class="marquee-container">
+            <div class="marquee-track">
+                <div class="logo-group">
+                    <img src="images/client-global-01.png" alt="global" class="logo">
+                    <img src="images/client-global-02.png" alt="express" class="logo">
+                    <img src="images/client-global-03.png" alt="cargo" class="logo">
+                    <img src="images/client-global-04.png" alt="expr" class="logo">
+                    <img src="images/client-global-05.png" alt="logista" class="logo">
+                    <img src="images/client-global-06.png" alt="deliv" class="logo">
+                    <img src="images/client-global-07.png" alt="fastSh" class="logo">
+                    <img src="images/client-global-08.png" alt="drone" class="logo">
+                    <img src="images/client-global-09.png" alt="fastBox" class="logo">
+                </div>
+                <div class="logo-group">
+                    <img src="images/client-global-01.png" alt="global" class="logo">
+                    <img src="images/client-global-02.png" alt="express" class="logo">
+                    <img src="images/client-global-03.png" alt="cargo" class="logo">
+                    <img src="images/client-global-04.png" alt="expr" class="logo">
+                    <img src="images/client-global-05.png" alt="logista" class="logo">
+                    <img src="images/client-global-06.png" alt="deliv" class="logo">
+                    <img src="images/client-global-07.png" alt="fastSh" class="logo">
+                    <img src="images/client-global-08.png" alt="drone" class="logo">
+                    <img src="images/client-global-09.png" alt="fastBox" class="logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <div class="map-container" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127223.13155844576!2d6.9223933010042975!3d4.817576558060906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1069cea39f2c48e3%3A0x53562bdd7d8832db!2sPort%20Harcourt%2C%20Rivers!5e0!3m2!1sen!2sng!4v1748077256269!5m2!1sen!2sng" 
+                width="600" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="subscribe-section">
+        <div class="container">
+            <div class="subscribe-content">
+                <div class="subscribe-header">
+                    <h4 data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100">Subscribe for latest updates & insights</h4>
+                </div>
+                <form class="EmailCon" id="subscribeForm" action="https://formspree.io/f/mkonanyw" method="POST">
+                    <div class="input-wrapper">
+                        <input type="email" name="email" id="email" class="stay-updatedEmail" placeholder="Enter Your Email Address" required>
+                    </div>
+                    <button type="submit" class="submit-button" data-aos="fade-down" data-aos-duration="1400" data-aos-delay="200">
+                        Subscribe Now<i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footerContainer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo-container" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                    <div class="logoCon">
+                        <img src="images/logo-white.png" alt="logo">
+                    </div>
+                    <div class="footer-icon-container">
+                        <div>
+                            <a href="https://wa.link/nloqjg" target="_blank" class="contact__social-link">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-contact" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">
+                    <p class="footer-header">
+                        Say Hello
+                    </p>
+                    <p class="contact">
+                        +234 908 558 8783 <br> atlas@gmail.com
+                    </p>
+                </div>
+                <div class="footer-quick-link" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                    <p class="footer-header">
+                        Useful Link
+                    </p>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="service.html">Our Service</a></li>
+                        <li><a href="about.html">Company</a></li>
+                        <li><a href="about.html">News & Media</a></li>
+                        <li><a href="about.html">Team</a></li>
+                    </ul>
+                </div>
+                <div class="our-services-link" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                    <p class="footer-header">
+                        Our Services
+                    </p>
+                    <ul>
+                        <li><a href="service.html">Logistics</a></li>
+                        <li><a href="service.html">Manufacturing</a></li>
+                        <li><a href="service.html">Production</a></li>
+                        <li><a href="service.html">Transportation</a></li>
+                        <li><a href="service.html">Warehouse</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>Copyright © 2025 Atlas, All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <button id="scrollToTopBtn" title="Go to top">
+        <i class="fa-solid fa-plane"></i>
+    </button>
+
+    <script src="contact.js"></script>
+    <script src="script.js"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1400,
+        once: true,
+        easing: 'ease-in-out'
+      });
+    </script>
+</body>
+</html>

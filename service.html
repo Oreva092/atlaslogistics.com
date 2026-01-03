@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/svg+xml">
+    <title>Services - ATLAS - Logistics and Transport</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="about.css">
+    <link rel="stylesheet" type="text/css" href="service.css">
+    <!-- AOS LINK -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" /> 
+    <script src="https://kit.fontawesome.com/b55bbba4f4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="pageTransition"></div>
+
+    <div class="firstModal">
+        <div class="firtstModalCon">
+            <button class="closeModal">&times;</button>
+    
+            <h3><i class="fa-solid fa-check"></i></h3>
+            <p>Thanks for Subscribing!</p>
+        </div>
+    </div>
+
+
+    <div class="infoCon">
+        <div class="infos container">
+            <div class="head-info">
+                <div class="info">
+                    <i class="fa-solid fa-envelope"></i><span>atlas@gmail.com</span>
+                </div>
+                <div class="info">
+                    <i class="fa-solid fa-location-dot"></i><span>350 Main Street, 3rd Floor. Port-Harcourt</span>
+                </div>
+                <div class="info">
+                    <i class="fa-solid fa-phone"></i><span>+234 908 558 8783</span>
+                </div>
+            </div>
+            <div class="social-icons">
+                <div>
+                    <a href="https://wa.link/nloqjg" target="_blank" class="contact__social-link">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <header class="header">
+        <nav class="navBar container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Atlas-logo">
+            </div>
+            <ul class="navLinks"> 
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="search-call-to-action">
+                <div id="accountBtn" class="account-btn">
+                    <i class="fa-solid fa-user" id="defaultUserIcon"></i>
+                    <img id="userAvatar" hidden>
+                </div>
+                <div id="accountPopUp" class="account-popup" hidden>
+                    <div id="googleSignIn"></div>
+                    <div id="userInfo" hidden>
+                        <p id="userName"></p>
+                        <button id="logoutBtn">Log Out</button>
+                    </div>
+                </div>
+                <div id="hamburgerBtn" class="hamburger-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="nav-cta">
+                    <a href="contact.html">
+                        Book Consult <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div id="menuOverlay"></div>
+
+    <aside id="mobileMenu">
+        <div class="mobile-menu-header">
+            <img src="images/logo.png" alt="Atlas-logo">
+            <button id="closeMenu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </aside>
+
+
+    <section class="about-hero-section container">
+        <div class="about-hero-imgCon">
+            <div class="about-hero-overlay"></div>
+            <div class="about-hero-img">
+                <img src="images/service-hero-img.jpg" alt="worker">
+            </div>
+        </div>
+        <div class="about-hero-content">
+            <h1 data-aos="fade-right" data-aos-duration="1400" data-aos-delay="100">Our Services</h1>
+            <p class="breadCrumb" data-aos="fade-right" data-aos-duration="1400" data-aos-delay="400">
+                <a href="index.html">ATLAS</a><span> ›</span> SERVICES
+            </p>
+        </div>
+    </section>
+
+    <section class="service-section">
+        <div class="container">
+            <div class="service-card-container">
+                <div class="service-Card" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100">
+                    <div class="serviceImgCon">
+                        <img src="images/service3.jpg" alt="Freight Transportation" loading="lazy">
+                    </div>
+                    <h3>Freight Transportation</h3>
+                    <p>
+                        We provide reliable freight transportation services designed to move goods safely and efficiently across local and regional routes.
+                    </p>
+                </div>
+                <div class="service-Card" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="200">
+                    <div class="serviceImgCon">
+                        <img src="images/service1.jpg" alt="Package Collection & Dispatch" loading="lazy">
+                    </div>
+                    <h3>Package Collection & Dispatch</h3>
+                    <p>
+                        Our package collection and dispatch service simplifies the movement of goods from origin to destination. We handle pickup, sorting, and dispatch with accuracy.
+                    </p>
+                </div>
+                <div class="service-Card" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400">
+                    <div class="serviceImgCon">
+                        <img src="images/service8.jpg" alt="Express Delivery Services" loading="lazy">
+                    </div>
+                    <h3>Express Delivery Services</h3>
+                    <p>
+                        For time-sensitive shipments, our express delivery solutions guarantee fast and secure transportation. We prioritize speed without compromising safety.
+                    </p>
+                </div>
+                <div class="service-Card" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="600">
+                    <div class="serviceImgCon">
+                        <img src="images/service4.jpg" alt="Cargo Handling & Management" loading="lazy">
+                    </div>
+                    <h3>Cargo Handling & Management</h3>
+                    <p>
+                        We offer professional cargo handling services to ensure goods are properly managed during loading, unloading, and transit.
+                    </p>
+                </div>
+                <div class="service-Card" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="800">
+                    <div class="serviceImgCon">
+                        <img src="images/cargo-plane.jpg" alt="Supply Chain Coordination" loading="lazy">
+                    </div>
+                    <h3>Supply Chain Coordination</h3>
+                    <p>
+                        Our supply chain coordination service helps businesses streamline their logistics operations. From planning to execution.
+                    </p>
+                </div>
+                <div class="service-Card" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="1000">
+                    <div class="serviceImgCon">
+                        <img src="images/service2.jpg" alt="Distribution & Last-Mile Delivery" loading="lazy">
+                    </div>
+                    <h3>Distribution & Last-Mile Delivery</h3>
+                    <p>
+                        We specialize in distribution and last-mile delivery solutions that ensure products reach their final destination efficiently.
+                    </p>
+                </div>
+                <div class="service-Card" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="1200">
+                    <div class="serviceImgCon">
+                        <img src="images/service9.jpg" alt="Fleet Management Solutions" loading="lazy">
+                    </div>
+                    <h3>Fleet Management Solutions</h3>
+                    <p>
+                        With our fleet management services, we oversee vehicle operations to ensure optimal performance, safety, and reliability.
+                    </p>
+                </div>
+                <div class="service-Card" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="1400">
+                    <div class="serviceImgCon">
+                        <img src="images/service6.jpg" alt="Secure Goods Storage & Handling" loading="lazy">
+                    </div>
+                    <h3>Secure Goods Storage & Handling</h3>
+                    <p>
+                        We offer short-term and controlled storage solutions designed to keep goods safe before onward transportation.
+                    </p>
+                </div>
+                <div class="service-Card" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="1600">
+                    <div class="serviceImgCon">
+                        <img src="images/service5.jpg" alt="Logistics Consulting & Planning" loading="lazy">
+                    </div>
+                    <h3>Logistics Consulting & Planning</h3>
+                    <p>
+                        We provide expert logistics consulting to help businesses design and improve their transportation strategies.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="subscribe-section">
+        <div class="container">
+            <div class="subscribe-content">
+                <div class="subscribe-header">
+                    <h4 data-aos="fade-up" data-aos-duration="1400" data-aos-delay="100">Subscribe for latest updates & insights</h4>
+                </div>
+                <form class="EmailCon" id="subscribeForm" action="https://formspree.io/f/mkonanyw" method="POST">
+                    <div class="input-wrapper">
+                        <input type="email" name="email" id="email" class="stay-updatedEmail" placeholder="Enter Your Email Address" required>
+                    </div>
+                    <button type="submit" class="submit-button" data-aos="fade-down" data-aos-duration="1400" data-aos-delay="200">
+                        Subscribe Now<i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footerContainer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo-container" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="100">
+                    <div class="logoCon">
+                        <img src="images/logo-white.png" alt="logo">
+                    </div>
+                    <div class="footer-icon-container">
+                        <div>
+                            <a href="https://wa.link/nloqjg" target="_blank" class="contact__social-link">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="3">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-contact" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">
+                    <p class="footer-header">
+                        Say Hello
+                    </p>
+                    <p class="contact">
+                        +234 908 558 8783 <br> atlas@gmail.com
+                    </p>
+                </div>
+                <div class="footer-quick-link" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                    <p class="footer-header">
+                        Useful Link
+                    </p>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="service.html">Our Service</a></li>
+                        <li><a href="about.html">Company</a></li>
+                        <li><a href="#">News & Media</a></li>
+                        <li><a href="#">Team</a></li>
+                    </ul>
+                </div>
+                <div class="our-services-link" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
+                    <p class="footer-header">
+                        Our Services
+                    </p>
+                    <ul>
+                        <li><a href="#">Logistics</a></li>
+                        <li><a href="#">Manufacturing</a></li>
+                        <li><a href="#">Production</a></li>
+                        <li><a href="#">Transportation</a></li>
+                        <li><a href="#">Warehouse</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>Copyright © 2025 Atlas, All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <button id="scrollToTopBtn" title="Go to top">
+        <i class="fa-solid fa-plane"></i>
+    </button>
+
+
+    <script src="service.js"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1400,
+        once: true,
+        easing: 'ease-in-out'
+      });
+    </script>
+</body>
+</html>
